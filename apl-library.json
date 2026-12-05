@@ -1,0 +1,20 @@
+{
+  "name": "cvxpy_base",
+  "package": "cvxpy-base",
+  "version": "1.0.0",
+  "title": "مكتبة cvxpy_base — مكتبة cvxpy للغة APL للغة APL",
+  "description": "مكتبة cvxpy للغة APL. كلمات عربية للغة APL تلف حزمة cvxpy.",
+  "entry": "cvxpy_base_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cvxpy-base"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cvxpy_base"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cvxpy_base"
+}
