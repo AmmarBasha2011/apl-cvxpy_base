@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة cvxpy_base للغة APL
 
 مكتبة cvxpy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cvxpy`.
